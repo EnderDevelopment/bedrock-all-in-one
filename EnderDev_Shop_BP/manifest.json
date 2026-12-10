@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "EnderDev Shop & Lobby",
+    "description": "Shop with custom armor, lobby command and guard bots for Bedrock",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "version": "1.0.0",
+      "entry": "scripts/main.js",
+      "dependencies": [
+        { "module_name": "@minecraft/server", "version": "2.9.0" },
+        { "module_name": "@minecraft/server-ui", "version": "2.0.0" }
+      ]
+    }
+  ]
+}
